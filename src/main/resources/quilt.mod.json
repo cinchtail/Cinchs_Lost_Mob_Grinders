@@ -2,7 +2,7 @@
   "schema_version": 1,
   "quilt_loader": {
     "group": "net.cinchtail",
-    "id": "${mod_id}",
+    "id": "cinchslostmobgrinders",
     "version": "${version}",
     "metadata": {
       "name": "${mod_name}",
